@@ -6,7 +6,7 @@ I'm passionate about computer science, software development and digital media. I
 
 Outside of programming, I enjoy playing drums and exploring other creative interests.
 
-🌐 **[Website](https://julia.sh)** &nbsp;·&nbsp; 💬 **[Social media](https://www.juliapri.pink/social)** &nbsp;·&nbsp; 📬 **[julia@aocalux.com](mailto:julia@aocalux.com)**
+🌐 **[Website: Julia.sh](https://julia.sh)** &nbsp;·&nbsp; 💬 **[Social media](https://www.juliapri.pink/social)** &nbsp;·&nbsp; 📬 **[julia@aocalux.com](mailto:julia@aocalux.com)**
 
 ---
 
